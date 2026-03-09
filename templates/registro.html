@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Registrar ciudadano</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">Sistema Electoral</div>
+
+<nav>
+<a href="/">Inicio</a>
+<a href="/registro">Registrar</a>
+<a href="/consulta">Consultar</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Registrar ciudadano</h1>
+
+<form action="/guardar" method="POST">
+
+<input type="text" name="nombre" placeholder="Nombre completo" required>
+
+<input type="text" name="documento" placeholder="Número de identificación" required>
+
+<input type="text" name="lugar" placeholder="Lugar de votación" required>
+
+<input type="text" name="direccion" placeholder="Dirección del lugar" required>
+
+<input type="text" name="mesa" placeholder="Mesa de votación" required>
+
+<button type="submit" class="btn-principal">Registrar</button>
+
+</form>
+
+</div>
+
+</section>
+
+</body>
+</html>
